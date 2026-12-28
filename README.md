@@ -17,3 +17,11 @@ Repo layout: build.py + source-data.json + vercel.json (framework null, outputDi
 + public/ (79 static files; routes are directories with index.html).
 When a custom domain is bought, add it to the Vercel project and update the canonical/sitemap
 base URL in build.py, then rebuild and push.
+
+## Domain note (2026-12-29)
+`pakistan-job-test-preparation.vercel.app` is still attached to the legacy project; the alias was
+manually assigned to the git project's production deployment. Until the domain is moved in the
+Vercel dashboard (legacy project -> Settings -> Domains -> remove, then add it to the git-linked
+project), after each push verify the main domain points at the newest production deployment and
+re-assign the alias if needed. The git project's own production domain
+`pakistan-job-test-preparation-omega.vercel.app` always updates automatically.
