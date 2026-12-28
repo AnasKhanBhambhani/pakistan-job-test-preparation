@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pakistan-job-test-preparation.vercel.app/sitemap.xml
